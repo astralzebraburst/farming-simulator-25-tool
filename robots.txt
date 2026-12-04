@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://astralzebraburst.github.io/farming-simulator-25-tool/sitemap.xml
